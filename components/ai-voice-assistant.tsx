@@ -38,6 +38,9 @@ export default function AIVoiceAssistant() {
 
   // Initialize speech recognition and synthesis
   useEffect(() => {
+    // Only run on client side
+    if (typeof window === 'undefined') return;
+    
     // Check for speech recognition support
     const SpeechRecognition = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
     
@@ -70,7 +73,7 @@ export default function AIVoiceAssistant() {
     }
 
     // Check for speech synthesis support
-    if ('speechSynthesis' in window) {
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
       speechSynthesisRef.current = window.speechSynthesis;
     }
 

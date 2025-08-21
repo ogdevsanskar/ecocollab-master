@@ -40,7 +40,7 @@ export default function RoutePreloader() {
       const target = e.target as HTMLElement
       const link = target.closest('a')
       
-      if (link && link.href && link.origin === window.location.origin) {
+      if (link && link.href && typeof window !== 'undefined' && link.origin === window.location.origin) {
         const href = new URL(link.href).pathname
         if (CRITICAL_ROUTES.includes(href)) {
           router.prefetch(href)
@@ -48,10 +48,13 @@ export default function RoutePreloader() {
       }
     }
 
-    document.addEventListener('mouseover', handleLinkHover)
-    
-    return () => {
-      document.removeEventListener('mouseover', handleLinkHover)
+    // Only add event listeners on the client side
+    if (typeof document !== 'undefined') {
+      document.addEventListener('mouseover', handleLinkHover)
+      
+      return () => {
+        document.removeEventListener('mouseover', handleLinkHover)
+      }
     }
   }, [router, pathname])
 
