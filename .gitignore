@@ -10,7 +10,10 @@ node_modules/
 /build
 /dist
 /.next/
+*//.next/
+**/.next/
 /out/
+*/out/
 
 # Runtime data
 pids
@@ -83,7 +86,25 @@ temp/
 
 # TypeScript build info
 *.tsbuildinfo
+**/tsconfig.tsbuildinfo
 next-env.d.ts
 
 # Vercel
 .vercel
+
+# Next.js cache and build files
+**/.next/
+**/out/
+**/.next/cache/
+**/build/
+**/dist/
+
+# Package lock files (keep only one)
+package-lock.json
+**/package-lock.json
+yarn.lock
+**/yarn.lock
+
+# Test files
+test-*.html
+**test-*.html
