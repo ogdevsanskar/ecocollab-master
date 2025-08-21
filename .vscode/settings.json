@@ -10,7 +10,8 @@
     "**/out": true,
     "**/dist": true,
     "**/build": true,
-    "**/node_modules": true
+    "**/node_modules": true,
+    "frontend/.next": true
   },
   "files.watcherExclude": {
     "**/.git/objects/**": true,
@@ -19,7 +20,8 @@
     "**/.next/**": true,
     "**/out/**": true,
     "**/dist/**": true,
-    "**/build/**": true
+    "**/build/**": true,
+    "frontend/.next/**": true
   },
   "search.exclude": {
     "**/node_modules": true,
@@ -28,7 +30,8 @@
     "**/.next": true,
     "**/out": true,
     "**/dist": true,
-    "**/build": true
+    "**/build": true,
+    "frontend/.next": true
   },
   "eslint.workingDirectories": [
     { "mode": "auto" }
@@ -36,5 +39,19 @@
   "eslint.options": {
     "ignorePath": ".eslintignore"
   },
-  "typescript.preferences.excludePackageJsonAutoImports": "on"
+  "typescript.preferences.excludePackageJsonAutoImports": "on",
+  "html.validate.styles": false,
+  "css.validate": false,
+  "scss.validate": false,
+  "less.validate": false,
+  "eslint.enable": true,
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "eslint.lintTask.enable": true,
+  "problems.decorations.enabled": false,
+  "html.format.enable": false
 }
