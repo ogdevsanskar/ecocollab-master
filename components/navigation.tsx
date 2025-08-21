@@ -21,8 +21,16 @@ import {
   Settings,
   Zap
 } from "lucide-react"
-import { WalletConnector } from "./wallet-connector"
+import dynamic from "next/dynamic"
 import SplineToggle from "./spline-toggle"
+
+// Dynamically import WalletConnector to prevent SSR issues
+const WalletConnector = dynamic(() => import("./wallet-connector").then(mod => ({ default: mod.WalletConnector })), {
+  ssr: false,
+  loading: () => (
+    <div className="w-8 h-8 bg-gray-600 rounded animate-pulse"></div>
+  )
+})
 
 const Navigation = memo(function Navigation() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
