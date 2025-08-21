@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/community/page": "/community",
+  "/collaboration/page": "/collaboration",
+  "/analytics/page": "/analytics",
+  "/dashboard/page": "/dashboard",
+  "/data/page": "/data",
+  "/data-collection/page": "/data-collection",
+  "/funding/page": "/funding",
+  "/learning/page": "/learning",
+  "/maps/page": "/maps",
+  "/projects/page": "/projects",
+  "/page": "/",
+  "/reports/page": "/reports",
+  "/sustainability/page": "/sustainability"
+}

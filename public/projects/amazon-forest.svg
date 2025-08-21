@@ -1,0 +1,27 @@
+<!-- Amazon Forest Placeholder -->
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="forestGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#forestGrad)"/>
+  <circle cx="80" cy="80" r="20" fill="#228B22"/>
+  <circle cx="120" cy="60" r="25" fill="#32CD32"/>
+  <circle cx="160" cy="75" r="22" fill="#228B22"/>
+  <circle cx="200" cy="65" r="28" fill="#32CD32"/>
+  <circle cx="240" cy="80" r="20" fill="#228B22"/>
+  <circle cx="280" cy="70" r="24" fill="#32CD32"/>
+  <circle cx="320" cy="85" r="18" fill="#228B22"/>
+  <rect x="75" y="100" width="10" height="50" fill="#8B4513"/>
+  <rect x="115" y="85" width="10" height="65" fill="#8B4513"/>
+  <rect x="155" y="97" width="10" height="53" fill="#8B4513"/>
+  <rect x="195" y="93" width="10" height="57" fill="#8B4513"/>
+  <rect x="235" y="100" width="10" height="50" fill="#8B4513"/>
+  <rect x="275" y="94" width="10" height="56" fill="#8B4513"/>
+  <rect x="315" y="103" width="10" height="47" fill="#8B4513"/>
+  <text x="200" y="250" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="20" font-weight="bold">Amazon Rainforest</text>
+  <text x="200" y="275" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14">Restoration Project</text>
+</svg>

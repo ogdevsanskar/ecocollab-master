@@ -1,0 +1,135 @@
+/* CSS-based 3D Earth Animation Fallback */
+@keyframes earthRotation {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes earthGlow {
+  0%, 100% {
+    box-shadow: 0 0 30px rgba(50, 140, 193, 0.3), 
+                0 0 60px rgba(50, 140, 193, 0.2), 
+                0 0 90px rgba(50, 140, 193, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(50, 140, 193, 0.4), 
+                0 0 80px rgba(50, 140, 193, 0.3), 
+                0 0 120px rgba(50, 140, 193, 0.2);
+  }
+}
+
+.css-earth-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(135deg, 
+    #0f172a 0%, 
+    #1e293b 25%, 
+    #0f172a 50%, 
+    #164e63 75%, 
+    #0f172a 100%);
+}
+
+.css-earth-sphere {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  height: 400px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle at 30% 30%, 
+    #4ade80 0%, 
+    #22d3ee 20%, 
+    #3b82f6 40%, 
+    #1e40af 60%, 
+    #1e293b 80%, 
+    #0f172a 100%);
+  border-radius: 50%;
+  animation: earthRotation 20s linear infinite, earthGlow 4s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+.css-earth-atmosphere {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 420px;
+  height: 420px;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, 
+    transparent 70%, 
+    rgba(59, 130, 246, 0.2) 80%, 
+    rgba(59, 130, 246, 0.1) 90%, 
+    transparent 100%);
+  border-radius: 50%;
+  animation: earthRotation 25s linear infinite reverse;
+}
+
+.css-earth-stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(2px 2px at 20px 30px, #ffffff, transparent),
+    radial-gradient(2px 2px at 40px 70px, rgba(255,255,255,0.8), transparent),
+    radial-gradient(1px 1px at 90px 40px, #ffffff, transparent),
+    radial-gradient(1px 1px at 130px 80px, rgba(255,255,255,0.6), transparent),
+    radial-gradient(2px 2px at 160px 30px, #ffffff, transparent);
+  background-repeat: repeat;
+  background-size: 200px 100px;
+  animation: earthRotation 60s linear infinite;
+  opacity: 0.6;
+}
+
+.css-earth-continents {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 380px;
+  height: 380px;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, 
+    transparent 0%, 
+    rgba(34, 197, 94, 0.8) 20%, 
+    transparent 25%),
+    radial-gradient(circle at 70% 30%, 
+    transparent 0%, 
+    rgba(34, 197, 94, 0.6) 15%, 
+    transparent 20%),
+    radial-gradient(circle at 30% 70%, 
+    transparent 0%, 
+    rgba(34, 197, 94, 0.7) 18%, 
+    transparent 23%);
+  animation: earthRotation 20s linear infinite;
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .css-earth-sphere,
+  .css-earth-atmosphere,
+  .css-earth-continents {
+    width: 300px;
+    height: 300px;
+  }
+  
+  .css-earth-atmosphere {
+    width: 320px;
+    height: 320px;
+  }
+  
+  .css-earth-continents {
+    width: 280px;
+    height: 280px;
+  }
+}
